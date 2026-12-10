@@ -41,6 +41,11 @@ cd frontend
 npm.cmd ci
 npm.cmd run dev
 ```
+## 🎥 Démonstration vidéo
+
+
+https://github.com/user-attachments/assets/1c72eec2-aa3f-410e-beda-946493659326
+
 
 ## Parcours de démonstration
 
